@@ -1,0 +1,15 @@
+name: Git Action Test
+on:
+    push:
+      branches: main
+    pull_request:
+      branches: main
+    workflow_dispatch:
+
+jobs:
+   my_job:
+     runs-on: windows-latest
+     steps: 
+       - uses: actions/checkout@v4
+       - name: example name
+       - run: echo "Hello GitHub"
